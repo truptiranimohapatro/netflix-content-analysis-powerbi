@@ -18,11 +18,9 @@ This project analyzes Netflix movies and TV shows using Microsoft Power BI. The 
 
 ---
 
-## 🖼️ Dashboard Preview
+## 📊 Dashboard Preview
 
-<p align="center">
-  <img src="Netflix Dashboard.jpg" alt="Netflix Power BI Dashboard" width="100%">
-</p>
+![Netflix Power BI Dashboard](Dashboard.jpg)
 
 ---
 
